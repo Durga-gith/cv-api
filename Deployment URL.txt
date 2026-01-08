@@ -1,0 +1,6 @@
+Deployment URL:
+The application was deployed locally using Docker.
+URL: http://localhost:8000
+
+API Documentation:
+Available at http://localhost:8000/docs
